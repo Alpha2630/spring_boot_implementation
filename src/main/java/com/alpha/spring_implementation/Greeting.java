@@ -1,4 +1,4 @@
 package com.alpha.spring_implementation;
 
-public class Greeting {
+public record Greeting(long id, String content) {
 }
